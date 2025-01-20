@@ -7,9 +7,9 @@ Knitted is a social platform designed to simplify and enhance the experience of 
 - Benefit from secure login and project-sharing options.
 
 ## Team Members and Their Roles
-- **Brianna Bouassali**: Project Manager, Lead Developer, UI/UX Designer.
-- **Lama Koleib**: Build Manager, Lead Developer, UI/UX Designer.
-- **Zeynep Sevincel**: QA Manager, Lead Developer, UI/UX Designer.
+- **Brianna Bouassali**: Project Manager, Developer, UI/UX Designer.
+- **Lama Koleib**: Build Manager, Developer, UI/UX Designer.
+- **Zeynep Sevincel**: QA Manager, Developer, UI/UX Designer.
 
 ## Customer Information
 - **Name**: Mohamed Shakir
@@ -30,7 +30,7 @@ Knitted is a social platform designed to simplify and enhance the experience of 
 ## Expected/Anticipated Architecture
 - **Frontend**: Built using Next.js to ensure a responsive and modern user interface.
 - **Backend**: Supabase for user authentication and real-time database features.
-- **Messaging Broker**: RabbitMQ for managing asynchronous operations like notifications.
+- **Messaging Broker**: PGMQ (Postgres Message Queues) for managing asynchronous operations like notifications.
 - **Deployment**: Hosted on Vercel for fast and reliable service.
 - **UI Components**: Styled using Shadcn; mockups and design prototypes created in Figma.
 - **Project Management**: Using Notion to track tasks, assign responsibilities, and manage deadlines.
@@ -58,4 +58,4 @@ Knitted is a social platform designed to simplify and enhance the experience of 
     - Interact with posts/projects (like, comment, favorite).
     - Search and browse knitting patterns, yarn and projects.
 - **Tool Setup**:
-  - **Collaboration**: Supabase for database management, RabbitMQ for backend messaging.
+  - **Collaboration**: Supabase for database management, PGMQ for backend messaging.

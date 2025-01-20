@@ -56,6 +56,7 @@ Knitted is a social platform designed to simplify and enhance the experience of 
     - User sign-up, login, and profile management.
     - Follow other users and see followed posts in a personalized feed.
     - Interact with posts/projects (like, comment, favorite).
-    - Search and browse knitting patterns, yarn and projects.
+    - Search and browse knitting patterns, yarn, and projects.
 - **Tool Setup**:
   - **Collaboration**: Supabase for database management, PGMQ for backend messaging.
+  - **Deployment**: The application will be initially deployed using Vercel.

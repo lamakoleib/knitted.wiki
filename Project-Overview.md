@@ -1,10 +1,24 @@
 # Project Outline
-Knitted is a social platform designed to simplify and enhance the experience of sharing knitting projects. It aims to provide a user-friendly and accessible alternative to existing platforms by allowing users to:
-- Share patterns and track projects.
-- View some pattern information without logging in.
-- Connect with others in the knitting community.
-- Enjoy a modern, simple design for easy navigation.
-- Benefit from secure login and project-sharing options.
+Knitted is a social platform inspired by Instagram and TikTok but tailored 
+specifically for knitters, offering tools and features designed to enhance 
+the knitting experience. It’s a space where knitters can connect, share their
+work, and be inspired, with tools and features specifically designed for their craft.
+Users can:
+- **Share Patterns and Track Projects**: Users can upload and share their knitting 
+patterns and track the progress of their projects all in one place.
+- **Save Your Favorites**: Users can favorite posts, yarns, and patterns to save them for later, 
+creating a personalized collection of inspiration and resources.
+- **View Patterns Without Logging In**: Visitors can explore basic pattern information 
+without needing to create an account, making it easier to discover what the platform offers.
+- **Connect with the Knitting Community**: Users can interact with others by liking, commenting, 
+and sharing ideas, just like on Instagram or TikTok, but with a focus on knitting. Users can also send 
+direct messages to connect and collaborate.
+- **Buy and Sell Patterns and Yarn**: Users can sell their patterns or yarn directly through the platform, 
+providing an opportunity to support creators and access unique, high-quality materials.
+- **Enjoy a User-Friendly Design**: The platform is easy to navigate, with a clean 
+and simple layout, so anyone can use it, even if they’re not tech-savvy.
+- **Secure Sharing Options**: Users can choose to keep their projects private or share them publicly with 
+the community. The platform also prioritizes privacy and data security.
 
 ## Team Members and Their Roles
 - **Brianna Bouassali**: Project Manager, Developer, UI/UX Designer.

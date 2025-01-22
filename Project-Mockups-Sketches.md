@@ -12,3 +12,21 @@
 
 ### The Search Page:
 ![image](https://github.com/user-attachments/assets/583320a3-39cc-4ca2-ac68-5524537998fd)
+
+### The Sidebar:
+![image](https://github.com/user-attachments/assets/6fa7bd69-71dc-447c-be62-b073816438c3)
+
+### The Posts:
+![image](https://github.com/user-attachments/assets/32dd157d-585f-4df1-b483-064cdd4d571d)
+
+### The Description and Info Entry:
+![image](https://github.com/user-attachments/assets/e50375ee-3a5c-4941-b61d-a5abb4430cfa)
+
+### The Log In Page:
+![image](https://github.com/user-attachments/assets/26e93f0e-6487-4c51-bf54-d5e39850b809)
+
+### The Sign Up Page:
+![image](https://github.com/user-attachments/assets/1efa2dea-8356-49c1-bb66-b2c5af8bfc24)
+
+### The Welcome and Verify your Account Emails:
+

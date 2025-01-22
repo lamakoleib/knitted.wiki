@@ -1,1 +1,1 @@
-Welcome to the knitted wiki!
+[Redirecting to Project Overview](Project-Overview)

@@ -28,5 +28,5 @@
 ### The Sign Up Page:
 ![image](https://github.com/user-attachments/assets/1efa2dea-8356-49c1-bb66-b2c5af8bfc24)
 
-### The Welcome and Verify your Account Emails:
-
+### The Verification Emails:
+![image](https://github.com/user-attachments/assets/5f20b5a3-c874-4801-b1cc-3c3a7ee860d9)

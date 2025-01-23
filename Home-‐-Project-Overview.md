@@ -1,5 +1,5 @@
 # Project Outline
-Knitted is a social platform inspired by Instagram and TikTok but tailored 
+Knitted is a social platform inspired by Instagram but tailored 
 specifically for knitters, offering tools and features designed to enhance 
 the knitting experience. It’s a space where knitters can connect, share their
 work, and be inspired, with tools and features specifically for them.

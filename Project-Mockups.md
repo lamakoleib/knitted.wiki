@@ -31,3 +31,5 @@
 ### The Verification Emails:
 <img src="https://github.com/user-attachments/assets/5f20b5a3-c874-4801-b1cc-3c3a7ee860d9" alt="Verification Emails" width="600">
 
+### The Patterns Page:
+<img src="https://github.com/user-attachments/assets/6ccd565a-e5ce-4d19-85f3-f6b2df63773a" alt="Verification Emails" width="600">

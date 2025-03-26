@@ -48,7 +48,7 @@
           <li>Setup authentication emails for sign up on Supabase.</li>
         </ul>
       </td>
-      <td>Spent around 10–15 hours per week consistently throughout the semester, following an agile development approach with continuous integration.</td>
+      <td>Spent around 10 hours weekly.</td>
 </td>
     </tr>
   </tbody>

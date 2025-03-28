@@ -47,7 +47,7 @@
 <li> Implemented interactions with posts like likes / comments etc.</li>
         </ul>
       </td>
-      <td></td>
+      <td>Spent around 15 hours weekly.</td>
     </tr>
     <tr>
       <td><strong>Zeynep Sevincel</strong></td>

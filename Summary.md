@@ -31,7 +31,7 @@
         <ul>
           <li>Designed database ER diagram and set up database in Supabase.</li>
           <li>Designed mockups for cards, profile page, patterns page, and other features using Adobe Illustrator, Photoshop, and Figma.</li>
-          <li>Implemented UI/UX best practices while designing flow of actions.</li>
+          <li>Implemented UI/UX best practices while designing user flow.</li>
 <li>Implemented initial database server actions.</li>
 <li>Implemented initial GH action for builds.</li>
 <li> Implemented login / sign up pages with authentication.</li>
@@ -39,6 +39,7 @@
 <li> Implemented user data side bar information.</li>
 <li> Added animations with custom transition delay for login page.</li>
 <li> Implemented profile details page, place holder profile pages, and follow / unfollow action. </li>
+<li> Implemented final profile page structure.</li>
 <li> Implemented the feed page, using complex SQL statements to join data from multiple tables to fetch the users' followings' posts.</li>
 <li> End-to-end implementation for uploading posts.</li>
 <li> Updated profile pages to use real posts.</li>

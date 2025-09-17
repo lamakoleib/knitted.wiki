@@ -97,20 +97,17 @@ The feed will dynamically update based on user activity and preferences.
 and adding them to their favorites.
     - **Search and Browse Functionality:** Implement a comprehensive search tool that lets users explore knitting patterns, yarn, and projects 
 based on categories, tags, or keywords.
+- **Second Term Release**:
     - **Yarn Page:** Implement a page specifically for browsing and discovering yarn options. Users can explore different types of yarn, brands, 
 and user reviews.
     - **Patterns Page:** Include a dedicated page where users can explore a wide range of knitting patterns. This page will feature options to 
 filter by categories, popularity, and more, making it easier for users to find patterns that suit their needs.
     - **Track Your Progress:** Include a feature for users to track their progress on knitting projects. Users can set goals, log updates, and 
 add notes or photos to document their journey.
-- **Second Term Release**:
     - **Private Messaging:** Introduce a feature for users to privately message each other to allow direct communication and collaboration.
     - **Profile Privacy Options:** Implement an option for users to make their profiles private, restricting access to their posts and profile 
 details to only approved followers.
     - **Limited Access Without an Account:** Allow visitors to browse parts of the website without logging in or creating an account.
-    - **Buy/Sell Yarn and Patterns:** Develop a marketplace where users can buy and sell yarn and patterns.
-    - **Advanced Filtering and Sorting:** Enhance the Patterns Page and Yarn Page with advanced filtering options to make it easier for users to 
-find what they are looking for.
     - **Content Moderation Tools:** Implement tools for users to report inappropriate content or spam.
     - **Improved Interaction Features:** Add group or forum functionality where users can join knitting communities based on shared interests, such as specific types of patterns or yarn.
 - **Tool Setup**:

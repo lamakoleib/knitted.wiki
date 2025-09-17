@@ -107,9 +107,7 @@ add notes or photos to document their journey.
     - **Private Messaging:** Introduce a feature for users to privately message each other to allow direct communication and collaboration.
     - **Profile Privacy Options:** Implement an option for users to make their profiles private, restricting access to their posts and profile 
 details to only approved followers.
-    - **Limited Access Without an Account:** Allow visitors to browse parts of the website without logging in or creating an account.
     - **Content Moderation Tools:** Implement tools for users to report inappropriate content or spam.
-    - **Improved Interaction Features:** Add group or forum functionality where users can join knitting communities based on shared interests, such as specific types of patterns or yarn.
 - **Tool Setup**:
   - **Collaboration**: Supabase for database management, PGMQ for backend messaging.
   - **Deployment**: The application will be initially deployed using Vercel.

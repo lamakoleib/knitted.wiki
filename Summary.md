@@ -20,7 +20,8 @@
           <li>Added a dropdown menu to each post with several options including “Edit Post”. When the user clicks “Edit Post”, it redirects them to a separate edit page, where they can update the post information, and these changes are then saved back to the database.</li>
           <li>Fixed UI/UX bugs, including the comment count issue where hovering over a post now displays the correct number of comments, and resolved problems with profile pictures not appearing properly in profile search results.</li>
           <li>Documented everything in our Wiki, including project designs, requirements, and scope.</li>
-          <li>Contributed to the UI designs on Figma for pages like the profile page, feed page, search/explore page, etc.</li>
+          <li>Contributed to the UI designs on Figma for pages like the profile page, feed page, search/explore page, yarn general and info page, etc.</li>
+          <li>Designed and implemented the notifications page.</li>
         </ul>
       </td>
       <td>Spent around 10–15 hours per week consistently throughout the semester, following an agile development approach with continuous integration.</td>

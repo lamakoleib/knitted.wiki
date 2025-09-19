@@ -33,3 +33,6 @@
 
 ### The Patterns Page:
 <img src="https://github.com/user-attachments/assets/6ccd565a-e5ce-4d19-85f3-f6b2df63773a" alt="Verification Emails" width="600">
+
+### The Yarn Page:
+<img src="https://github.com/user-attachments/assets/6ccd565a-e5ce-4d19-85f3-f6b2df63773a" alt="Verification Emails" width="600">

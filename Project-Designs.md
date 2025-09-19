@@ -35,4 +35,4 @@
 <img src="https://github.com/user-attachments/assets/6ccd565a-e5ce-4d19-85f3-f6b2df63773a" alt="Verification Emails" width="600">
 
 ### The Yarn Page:
-<img src="https://github.com/user-attachments/assets/6ccd565a-e5ce-4d19-85f3-f6b2df63773a" alt="Verification Emails" width="600">
+<img src="<img width="745" height="297" alt="image" src="https://github.com/user-attachments/assets/19eeaf71-cfee-4f51-88db-2a71417eaf73" />" alt="Verification Emails" width="600">

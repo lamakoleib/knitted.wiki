@@ -104,10 +104,10 @@ and user reviews.
 filter by categories, popularity, and more, making it easier for users to find patterns that suit their needs.
     - **Track Your Progress:** Include a feature for users to track their progress on knitting projects. Users can set goals, log updates, and 
 add notes or photos to document their journey.
-    - **Private Messaging:** Introduce a feature for users to privately message each other to allow direct communication and collaboration.
-    - **Profile Privacy Options:** Implement an option for users to make their profiles private, restricting access to their posts and profile 
-details to only approved followers.
-    - **Content Moderation Tools:** Implement tools for users to report inappropriate content or spam.
+    - **Delete or Archive Posts:** A way to delete/archive posts.
+    - **Save Posts:** A way to save posts to a seperate page.
+    - **Notifications Page:** A page to get notified on all activity happening through your profile.
+    - **Tagging Feature:** A feature to tag users on specific posts.
 - **Tool Setup**:
   - **Collaboration**: Supabase for database management, PGMQ for backend messaging.
   - **Deployment**: The application will be initially deployed using Vercel.

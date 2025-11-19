@@ -68,7 +68,7 @@
   </tbody>
 </table>
 
-<h2>Summary of Issues</h2>
+<h2>First Term Challenges Encountered</h2>
 <p>Here’s a list of some of the issues we had to consider and resolve:</p>
 <ul>
   <li><strong>Writing unit tests:</strong> Creating test cases using Jest for our main components took more time than we thought especially since none of us had much experience with it. We had to figure out how to mock the backend properly in our tests and make sure everything worked the same way it would in the real app.</li>
@@ -77,7 +77,7 @@
   <li><strong>Fixing small but important bugs:</strong> We had several bugs that we had to fix including a bug where the comment count wasn’t showing the right number when users hovered over a post. We fixed that so it always shows the correct number. There was also a problem with profile pictures not showing up in search results. We figured it was an issue with how we were fetching and displaying the images, and we fixed it.</li>
 </ul>
 
-<h2>First Semester Accomplishments</h2>
+<h2>First Term Accomplishments</h2>
 <p>We achieved most of what we planned for the first semester. We completed the main features that were part of our first-term scope. <strong>Here's what we finished:</strong></p>
 <ul>
   <li><strong>User Sign-Up, Login, and Profile Management:</strong> Users can create accounts, log in securely, and customize their profiles by adding/editing posts with specific project descriptions.</li>
@@ -93,7 +93,7 @@
 </ul>
 <p>Overall, we’re happy with what we’ve accomplished so far, and we plan to complete the remaining features in the second semester.</p>
 
-<h2>Plan for Second Semester</h2>
+<h2>Plan for Second Term</h2>
 <p>
 For the second semester, we plan to start by finishing the features we didn’t complete in the first term. This includes adding the favorites feature for posts and completing both the Patterns Page and the Yarn Page. After that, we will focus on new features, such as private messaging so users can chat with each other, profile privacy settings to control who can view their profiles, and a notifications tab where users can see updates like new followers, comments, and likes. We also plan to enhance the settings page to give users more options for managing their accounts and privacy. In addition, we want to allow visitors to browse parts of the site without needing to create an account. Other features we’re planning to include are a buy/sell marketplace for yarn and patterns, and tools for reporting inappropriate posts or comments. Lastly, we want to improve the search page by adding an explore section to help users discover new patterns, projects, and profiles.
 </p>

@@ -40,7 +40,7 @@
   </tbody>
 </table>
 
-<h2>Summary of Issues – Second Term</h2>
+<h2>Second Term Challenges Encountered</h2>
 <p>Here’s a list of some of the issues we ran into during the second term:</p>
 <ul>
   <li><strong>Keeping tests updated:</strong> As we added new features, a lot of our old test cases started failing. We had to update or rewrite tests and learn how to mock the backend properly so tests would pass consistently.</li>
@@ -54,7 +54,7 @@
   <li><strong>Coordinating shared features:</strong> Many new features touched the same components (feed, profile, search, notifications), which sometimes caused conflicts. We had to communicate more, split work into smaller tasks, and test together before merging.</li>
 </ul>
 
-<h2>Second Semester Accomplishments</h2>
+<h2>Second Term Accomplishments</h2>
 <p>In the second semester, we focused on completing core features, improving performance, and polishing the overall user experience. <strong>Here’s what we finished (updates we're done by November 30):</strong></p>
 <ul>
   <li><strong>Home Page:</strong> Built the full Home page with a clean layout, proper navigation and integration with backend data.</li>

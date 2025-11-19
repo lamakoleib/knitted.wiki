@@ -23,6 +23,8 @@
           <li>Removed the search bar on mobile when the app is accessed as a PWA to fix layout issues.</li>
           <li>Implemented and expanded the Settings page, adding functionality and improving the design.</li>
           <li>Fixed various mobile view issues across multiple pages to improve responsiveness.</li>
+          <li>Documented everything in our Wiki, including project designs, requirements, and scope.<li>
+          <li>Contributed to the UI designs on Figma for pages.<li>
         </ul>
       </td>
       <td>Approximately 15 hours.</td>

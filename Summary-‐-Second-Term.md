@@ -65,7 +65,7 @@
 
   <li><strong>Real-Time Follow/Unfollow:</strong> Updated the follow/unfollow functionality so changes appear instantly without refreshing the page.</li>
 
-  <li><strong>Tagging, Saving, and Archiving Posts:</strong> Added tagging so users can tag each other on posts, added the ability to save posts for later, and implemented an archive feature so users can hide posts without deleting them.</li>
+  <li><strong>Tagging, Saving and Archiving Posts:</strong> Added tagging so users can tag each other on posts, added the ability to save posts for later, and implemented an archive feature so users can hide posts without deleting them.</li>
 
   <li><strong>Post and Comment Deletion:</strong> Added delete buttons for posts and comments, allowing users to fully manage their content.</li>
 

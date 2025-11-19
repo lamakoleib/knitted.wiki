@@ -11,20 +11,20 @@
       <td><strong>Brianna Bouassali</strong></td>
       <td>
         <ul>
-          <li>Implemented the full Home page, including UI, functionality, and integration with backend data.</li>
+          <li>Implemented the full Home page, including UI, functionality and integration with backend data.</li>
           <li>Implemented the entire Notifications page, including backend logic so users receive notifications for new followers, likes on their posts, comments on their posts, and when they are tagged on a post.</li>
-          <li>Implemented the frontend for both the Yarn page and the Patterns page, ensuring proper navigation, layout, and UI consistency.</li>
+          <li>Implemented the frontend for both the Yarn page and the Patterns page, ensuring proper navigation, layout and UI consistency.</li>
           <li>Fixed the follow/unfollow button so it updates in real time without needing a refresh.</li>
           <li>Added error handling improvements across multiple areas of the application.</li>
           <li>Implemented the tagging feature that allows users to tag each other on posts.</li>
-          <li>Implemented the delete button for posts, enabling users to remove their own posts.</li>
+          <li>Implemented the delete button for posts, allowing users to remove their own posts.</li>
           <li>Fixed multiple issues with the search page, including reload issues and handling how results load and refresh.</li>
           <li>Implemented the delete comment functionality, allowing users to delete comments on posts.</li>
           <li>Removed the search bar on mobile when the app is accessed as a PWA to fix layout issues.</li>
           <li>Implemented and expanded the Settings page, adding functionality and improving the design.</li>
           <li>Fixed various mobile view issues across multiple pages to improve responsiveness.</li>
-          <li>Documented everything in our Wiki, including project designs, requirements, and scope.<li>
-          <li>Contributed to the UI designs on Figma for pages.<li>
+          <li>Documented everything in our Wiki, including project designs, requirements and scope.</li>
+          <li>Contributed to the UI designs on Figma for multiple pages.</li>
         </ul>
       </td>
       <td>Approximately 15 hours.</td>

@@ -36,8 +36,14 @@
     </tr>
     <tr>
       <td><strong>Zeynep Sevincel</strong></td>
-      <td></td>
-      <td></td>
+       <td>
+        <ul>
+          <li>Implemented the Save Project feature.</li>
+          <li>Implemented the Archive Project feature.</li>
+          <li>Handled all QA for the project, including writing, fixing, and updating all relevant Jest tests across pages, components and backend actions.</li>
+        </ul>
+      </td>
+      <td>Approximately 15 hours.</td>
     </tr>
   </tbody>
 </table>

@@ -31,8 +31,18 @@
     </tr>
     <tr>
       <td><strong>Lama Koleib</strong></td>
-      <td></td>
-      <td></td>
+      <td>
+        <ul>
+          <li>Integrated live knitting pattern data using the Ravelry API for both patterns and yarn pages</li>
+          <li>Mapped pattern data to show designer names, categories, and pattern details</li>
+          <li>Fixed image loading by extracting first_photo and photos from API</li>
+          <li>Removed unreliable yarn weight filtering for patterns page so it can search by category only </li>
+          <li>Used data normalization to group Ravelry categories into simpler user-friendly labels</li>
+          <li>Handled API errors, missing fields, and created smooth fallback UI</li>
+          <li>Implemented API fetch optimization using AbortController and dynamic no-cache mode</li>
+        </ul>
+      </td>
+       <td>Approximately 15 hours.</td>
     </tr>
     <tr>
       <td><strong>Zeynep Sevincel</strong></td>

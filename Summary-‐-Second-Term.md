@@ -33,7 +33,8 @@
       <td><strong>Lama Koleib</strong></td>
       <td>
         <ul>
-          <li>Integrated live knitting pattern data using the Ravelry API for both patterns and yarn pages</li>
+          <li>Integrated live knitting pattern data using the Ravelry API for patterns</li>
+          <li>Integrated live yarn data using the Ravelry API for the yarns page and mapped weights and brand names correctly</li>
           <li>Mapped pattern data to show designer names, categories, and pattern details</li>
           <li>Fixed image loading by extracting first_photo and photos from API</li>
           <li>Removed unreliable yarn weight filtering for patterns page so it can search by category only </li>

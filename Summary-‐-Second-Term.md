@@ -43,7 +43,7 @@
           <li>Implemented API fetch optimization using AbortController and dynamic no-cache mode</li>
         </ul>
       </td>
-       <td>Approximately 15 hours.</td>
+       <td>Approximately 30 hours.</td>
     </tr>
     <tr>
       <td><strong>Zeynep Sevincel</strong></td>

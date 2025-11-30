@@ -27,7 +27,7 @@
           <li>Contributed to the UI designs on Figma for multiple pages.</li>
         </ul>
       </td>
-      <td>Approximately 15 hours.</td>
+      <td>Approximately 15 hours weekly.</td>
     </tr>
     <tr>
       <td><strong>Lama Koleib</strong></td>
@@ -43,7 +43,7 @@
           <li>Implemented API fetch optimization using AbortController and dynamic no-cache mode</li>
         </ul>
       </td>
-       <td>Approximately 30 hours.</td>
+       <td>Approximately 30 hours weekly.</td>
     </tr>
     <tr>
       <td><strong>Zeynep Sevincel</strong></td>
@@ -54,7 +54,7 @@
           <li>Handled all QA for the project, including writing, fixing, and updating all relevant Jest tests across pages, components and backend actions.</li>
         </ul>
       </td>
-      <td>Approximately 15 hours.</td>
+      <td>Approximately 15 hours weekly.</td>
     </tr>
   </tbody>
 </table>

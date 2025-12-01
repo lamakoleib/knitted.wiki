@@ -77,7 +77,6 @@
         <ul>
           <li>Implemented front end for yarn page and info page</li>
           <li>Decided on using Ravelry for API to hook up backend for yarn page</li>
-          
         </ul>
       </td>
       <td>
@@ -89,34 +88,33 @@
       <td>TA meeting followed afterward</td>
     </tr>
     <tr>
-      <td>Feb 07, 2025</td>
+      <td>Oct 10, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Demoed progress so far</li>
-          <li>Debugging auth issues</li>
+          <li>Debugging yarn page API issues</li>
           <li>UI consistency feedback</li>
-          <li>Discussed follow system structure</li>
-          <li>Profile update functionality</li>
-          <li>Set up authentication email flow for sign-up</li>
+          <li>Profile settings discussion</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Enabled Supabase email verification</li>
+          <li>Work on API issue with yarn page</li>
+          <li>Planned for more tests</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Start project page structure</li>
-          <li>Build post creation form</li>
-          <li>Test sign-up email flow</li>
+          <li>Zeynep: work on save posts function</li>
+          <li>Brianna: tagging feature</li>
+          <li>Lama: finish implementing yarn page API integration</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Feb 14, 2025</td>
+      <td>Oct 17, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
@@ -131,20 +129,20 @@
       </td>
       <td>
         <ul>
-          <li>Finish project posting UI</li>
+          <li>Work on image fetching issue with yarn page</li>
           <li>Create client demo for current progress</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Feb 21, 2025</td>
+      <td>Oct 24, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Reflected on client feedback</li>
-          <li>Image upload and preview design</li>
-          <li>Discussed integration tests</li>
+          <li>testing progress for notifications page and polishing UI</li>
+          <li>Discussed getting test coverage for patterns, yarn, and notifications page</li>
         </ul>
       </td>
       <td>
@@ -155,7 +153,6 @@
       </td>
       <td>
         <ul>
-          <li>Add image preview</li>
           <li>Write basic Jest tests</li>
           <li>Polish styling</li>
         </ul>
@@ -163,19 +160,17 @@
       <td>-</td>
     </tr>
     <tr>
-      <td>Feb 28, 2025</td>
+      <td>Oct 31, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Mid-project reflection</li>
-          <li>Image uploads review</li>
-          <li>Final touches on profile + feed</li>
-          <li>Feedback on post interactions</li>
+          <li>Confirmed test coverage</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Set up plan to implement follow/unfollow functionality in upcoming sprint</li>
+          <li>Plan for archive post feature and fix database issues</li>
         </ul>
       </td>
       <td>
@@ -186,17 +181,18 @@
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 07, 2025</td>
+      <td>Nov 07, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Sprint 3 review</li>
-          <li>Feed responsiveness</li>
+          <li>Image issue resolved on yarn page</li>
+          <li>Successfully implemented delete post and delete comments feature</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Prioritized finishing follow/unfollow feature</li>
+          <li>Fixing mobile view</li>
         </ul>
       </td>
       <td>
@@ -207,30 +203,30 @@
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 14, 2025</td>
+      <td>Nov 14, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Project presentation planning</li>
-          <li>Follow/Unfollow service implementation review</li>
+          <li>Implemented settings page</li>
           <li>Deciding demo content</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Merged Follow/Unfollow service PR</li>
+          <li>Deciding on API integration method for patterns page</li>
           <li>Finalized presentation outline</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Test follow/unfollow flow</li>
+          <li>Test settings page errors</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 21, 2025</td>
+      <td>Nov 28, 2025 (skipped one week) </td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>

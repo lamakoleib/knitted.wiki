@@ -53,15 +53,13 @@
       <td>
         <ul>
           <li>Split tasks into frontend/backend</li>
-          <li>Planned for testing</li>
-          
+          <li>Planned for testing</li>     
         </ul>
       </td>
       <td>
         <ul>
           <li>Brianna: yarn page front end; Lama: yarn page backend; Zeynep: testing</li>
           <li>Lama: API research for hooking up yarn page</li>
-          
         </ul>
       </td>
       <td>-</td>
@@ -302,7 +300,7 @@
       <td>Kickoff</td>
     </tr>
     <tr>
-      <td>Feb 7, 2025</td>
+      <td>Oct 10, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>

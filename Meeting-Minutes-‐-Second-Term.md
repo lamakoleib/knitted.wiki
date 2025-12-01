@@ -238,7 +238,7 @@
       </td>
       <td>
         <ul>
-          <li>Freeze on feature changes</li>
+          <li>Tested patterns page API implementation and decided on tweaks</li>
           <li>Focus on polish and QA</li>
           <li>Presentation sections divided among team members</li>
           <li>Final merge strategy agreed upon (prioritize bug fixes & Wiki updates)</li>
@@ -257,7 +257,7 @@
 </table>
 
 <h2>Client Meetings</h2>
-<p><strong>Biweekly</strong> – Starting January 24th<br>
+<p><strong>Biweekly</strong> – Starting September 22nd<br>
 <strong>Duration:</strong> 1 Hour</p>
 
 <table>
@@ -273,120 +273,117 @@
   </thead>
   <tbody>
     <tr>
-      <td>Jan 24, 2025</td>
+      <td>Sep 22, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Client pitched project idea (Knitted)</li>
-          <li>Discussed core goals: social</li>
+          <li>Discussed vision for pattern and yarn pages using real Ravelry data</li>
+          <li>Previewed basic UI wireframes</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Emphasized importance of community, inspiration, and showcasing work</li>
-          <li>Preferred simple UX with strong visuals</li>
+          <li>Loved the idea of using actual designer data and yarn info</li>
+          <li>Asked for beginner-friendly category names</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Prepare initial mockups</li>
-          <li>Define technical stack</li>
+          <li>Use simplified labels instead of raw Ravelry tags</li>
+          <li>keep designer name visible</li>
         </ul>
       </td>
-      <td>Kickoff</td>
+      <td>Lama to normalize categories</td>
     </tr>
     <tr>
-      <td>Oct 10, 2025</td>
+      <td>Oct 6, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Presented updated UI wireframes</li>
-          <li>Reviewed schema draft</li>
-          <li>Discussed potential features</li>
+          <li>Introduced Save Project, Archive Project, and pattern search features</li>
+          <li>Showed filtering for yarns, patterns, and designers</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Impressed by clean UI</li>
-          <li>Suggested “in-progress” project visibility</li>
+          <li>Client wants Save/Archive to feel “personalized” and emphasized importance of usability for non-technical users</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Begin authentication and project posting</li>
+          <li>Zeynep to refine Save/Archive and QA</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Feb 21, 2025</td>
+      <td>Oct 20, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Demoed working prototype (landing page, auth)</li>
+          <li>Demoed follow/unfollow, tagging, and notifications features with real-time updates</li>
           <li>Gathered feedback on flow</li>
-          <li>Demoed working auth and profile editing</li>
-          <li>Showed initial post creation and editing flow</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Auth flow is smooth</li>
-          <li>Impressed by login/profile setup</li>
+          <li>Asked about post deleting and comment deleting feature</li>
+          <li>Impressed by notifications functionality</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Add profile picture upload</li>
-          <li>Improve onboarding UX</li>
-          <li>Plan next sprint around profile features</li>
-          <li>Continue improving user dashboard UI</li>
+          <li>Lama to refine API message formatting</li>
+          <li>Brianna to action delete posts/comments</li>
+          <li>Plan next sprint</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 7, 2025</td>
+      <td>Nov 3, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Showcased early version of project creation flow</li>
-          <li>Reviewed schema updates</li>
+          <li>Showcased post delete and comment delete feature</li>
+          <li>Reviewed other UI updates</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Likes step-by-step creation flow</li>
+          <li>Likes the clear UI and wants mobile view improved</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Add comment functionality</li>
+          <li>Fix mobile view and PWA manifest</li>
           <li>Polish visual consistency across pages</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 21, 2025</td>
+      <td>Nov 17, 2025</td>
       <td>Client, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Demoed search, profile, and personalized feed</li>
-          <li>Reviewed new follow/unfollow concept</li>
-          <li>Reviewed comments and like interactions</li>
+          <li>Demoed API integration with fixed images</li>
+          <li>Reviewed new profile settings features</li>
+          <li>Reviewed mobile view</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Excited about follow/unfollow backend service</li>
-          <li>Suggested adding go back button to settings</li>
+          <li>Excited about the working yarn fetching from Ravelry</li>
+          <li>Decided to not go with a messaging feature due to time constraints</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Finalize follow/unfollow logic</li>
-          <li>Continue working on Patterns page</li>
+          <li>Finalize pattern API integration in the same way as the yarn page</li>
+          <li>Continue working on Patterns page UI</li>
         </ul>
       </td>
       <td>-</td>

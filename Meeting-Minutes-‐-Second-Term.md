@@ -392,7 +392,7 @@
 </table>
 
 <h2>TA Meetings</h2>
-<p><strong>Biweekly</strong> – Starting January 31st<br>
+<p><strong>Biweekly</strong> – Starting September 15th<br>
 <strong>Duration:</strong> 30 Minutes</p>
 
 <table>
@@ -408,7 +408,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Jan 31, 2025</td>
+      <td>Sep 15, 2025</td>
       <td>TA, Zeynep, Lama, Brianna</td>
       <td>
         <ul>

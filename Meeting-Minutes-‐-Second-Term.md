@@ -412,8 +412,8 @@
       <td>TA, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Shared our project idea and goals</li>
-          <li>Discussed tech stack</li>
+          <li>Reviewed project plan and GitHub repo setup</li>
+          <li>Defined backend structure for notifications, yarn and patterns</li>
           <li>Talked about timeline for semester</li>
         </ul>
       </td>
@@ -431,12 +431,12 @@
       <td>First TA check-in</td>
     </tr>
     <tr>
-      <td>Feb 14, 2025</td>
+      <td>Sep 29, 2025</td>
       <td>TA, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Updated on auth, profile, and early post features</li>
-          <li>Shared next focus</li>
+          <li>Showed notifications page backend and UI</li>
+          <li>Added context to home page</li>
         </ul>
       </td>
       <td>
@@ -446,15 +446,17 @@
         </ul>
       </td>
       <td>-</td>
-      <td>Supportive and informal check-in</td>
+      <td>Work on yarn page backend mapping</td>
     </tr>
     <tr>
-      <td>Feb 28, 2025</td>
+      <td>Oct 20, 2025</td>
       <td>TA, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Mentioned what’s left for semester 1</li>
+          <li>Implemented tagging feature</li>
           <li>Checked in about how it is going with the client</li>
+          <li>Added Ravelry API for yarn page</li>
+          <li>Implemented delete button and tagged notifications</li>
         </ul>
       </td>
       <td>
@@ -466,24 +468,42 @@
       <td>-</td>
     </tr>
     <tr>
-      <td>Mar 14, 2025</td>
+      <td>Nov 3rd, 2025</td>
       <td>TA, Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Talked through completed features</li>
-          <li>Shared remaining work</li>
-          <li>Outlined what we’d demo in final presentation</li>
+          <li>Added archive post feature</li>
+          <li>Fixed yarn image loading/hydration issue</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Approved demo scope</li>
+          <li>TA pleased with testing progress</li>
           <li>Said to keep things simple and clean for final push</li>
-          <li>Asked to let him know of the code freeze date</li>
+          <li>Suggested improving mobile responsiveness</li>
         </ul>
       </td>
       <td>-</td>
       <td>Short meeting – everything on track</td>
+    </tr>
+   <tr>
+      <td>Nov 17th, 2025</td>
+      <td>TA, Zeynep, Lama, Brianna</td>
+      <td>
+        <ul>
+          <li>Hooked up patterns page to Ravelry API</li>
+          <li>Polished UI components and layouts</li>
+          <li>Refined search functionality and cleanup mocks</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Strong demo readiness</li>
+        </ul>
+      </td>
+      <td>-</td>
+      <td>Finalize documentation</td>
     </tr>
   </tbody>
 </table>

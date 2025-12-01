@@ -1,5 +1,5 @@
 <h2>Team Meetings</h2>
-<p><strong>Weekly</strong> – Every Friday starting January 17th<br>
+<p><strong>Weekly</strong> – Every Friday starting September 19th<br>
 <strong>Duration:</strong> 1 Hour</p>
 
 <table>
@@ -15,79 +15,77 @@
   </thead>
   <tbody>
     <tr>
-      <td>Jan 17, 2025</td>
+      <td>Sep 19, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Project kickoff</li>
+          <li>Reviewed project structure from last term</li>
           <li>Reviewed requirements from project brief</li>
-          <li>Discussed initial design ideas</li>
+          <li>Discussed notifications page and home page context</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Chose team communication tools (Discord, Notion)</li>
+          <li>Decided on notifications page design and functionality</li>
           <li>Scheduled regular weekly meetings</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Everyone installs environment</li>
-          <li>Create shared Notion space</li>
+          <li>Brianna: notifications page implementation</li>
+          <li>Lama: review PR leftover from last term for batch processing logic</li>
           <li>Prepare questions for next client meeting</li>
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Jan 24, 2025</td>
+      <td>Sep 26, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
-          <li>Technical stack review</li>
-          <li>Auth + DB setup</li>
-          <li>Designed initial pages: login, sign-up, dashboard</li>
+          <li>Backend logic for yarn page</li>
+          <li>Notifications implementation</li>
+          <li>Front end design and implementation for yarn page</li>
           <li>Sprint planning</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Split tasks into frontend/backend</li>
-          <li>Assigned repo permissions</li>
-          <li>Prioritized auth first</li>
+          <li>Planned for testing</li>
+          
         </ul>
       </td>
       <td>
         <ul>
-          <li>Setup GitHub repo</li>
-          <li>Set up Supabase tables</li>
-          <li>Create Supabase auth setup</li>
-          <li>Build sign-up/login forms</li>
-          <li>Start base layout</li>
+          <li>Brianna: yarn page front end; Lama: yarn page backend; Zeynep: testing</li>
+          <li>Lama: API research for hooking up yarn page</li>
+          
         </ul>
       </td>
       <td>-</td>
     </tr>
     <tr>
-      <td>Jan 31, 2025</td>
+      <td>Oct 3, 2025</td>
       <td>Zeynep, Lama, Brianna</td>
       <td>
         <ul>
           <li>Progress check on Sprint 1</li>
-          <li>Backend schema discussion</li>
+          <li>Backend discussion</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Created user profile schema</li>
-          <li>Agreed to use avatars and bios</li>
-          <li>Planned initial dashboard routing</li>
+          <li>Implemented front end for yarn page and info page</li>
+          <li>Decided on using Ravelry for API to hook up backend for yarn page</li>
+          
         </ul>
       </td>
       <td>
         <ul>
-          <li>Build profile page</li>
-          <li>Connect Supabase profile table</li>
+          <li>Lama: Implement API integration into yarn page</li>
+          <li>Brianna: Implement pattern page front end</li>
         </ul>
       </td>
       <td>TA meeting followed afterward</td>
